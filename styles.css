@@ -1,0 +1,55 @@
+:root{--navy:#123B65;--blue:#1E5AA8;--gold:#F2B705;--bg:#F5F7FA;--white:#fff;--text:#333D4B}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:120px}
+body{font:1rem/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text)}
+img{max-width:100%;display:block}ul{list-style:none}a{color:var(--blue)}
+h1,h2,h3,dt{color:var(--navy);line-height:1.2}h1,h2{margin-bottom:1rem}h3{margin:1rem 0 .5rem}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+header{position:sticky;top:0;z-index:10;background:var(--white);border-bottom:4px solid var(--gold)}
+nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;padding:.4rem 4vw}
+.logo img{height:60px;width:auto}
+.menu{display:flex;flex-wrap:wrap;gap:.25rem}
+.menu a,.menu button{display:block;font:600 .95rem/1.4 inherit;font-family:inherit;color:var(--blue);background:none;border:0;padding:.5rem .6rem;text-decoration:none;cursor:pointer}
+.menu a:hover,.menu button:hover,.menu [aria-current]{color:var(--navy);box-shadow:inset 0 -3px var(--gold)}
+.drop{position:relative}
+#sub{display:none;position:absolute;top:100%;left:0;min-width:230px;background:var(--white);border-top:3px solid var(--gold);box-shadow:0 8px 20px #0003}
+.drop.open #sub{display:block}
+.cards{display:grid;gap:4px;background:var(--navy)}
+.card{position:relative;display:block;height:25vh;height:25svh;min-height:130px;background:var(--blue);overflow:hidden}
+.card img{width:100%;height:100%;object-fit:cover}
+.card span{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:.75rem 6vw;background:#123b65b3;color:var(--white);font-weight:700;font-size:clamp(.95rem,2.4vw,1.5rem);line-height:1.3}
+.card:hover span{background:#1e5aa8b3}
+.slogan{background:var(--navy);color:var(--white);border-top:5px solid var(--gold);text-align:center;font-size:clamp(1.15rem,3vw,1.7rem);font-weight:600;padding:1.5rem 5vw}
+section{padding:3rem max(5vw,calc((100% - 1000px)/2))}
+.center{text-align:center}.white{background:var(--white)}
+.btn{display:inline-block;margin:.75rem .25rem 0;padding:.75rem 1.4rem;border-radius:4px;background:var(--blue);color:var(--white);font-weight:700;text-decoration:none}
+.cta{background:var(--gold);color:var(--navy)}
+.carousel{overflow:hidden}.carousel ul{display:flex}
+.carousel li{flex:0 0 50%;padding:.5rem}
+.carousel img{width:100%;height:100px;object-fit:contain}
+@media(min-width:700px){.carousel li{flex-basis:25%}.mv{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem}dl{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1rem}}
+.mv article,dl div{background:var(--white);padding:1.25rem;border-top:4px solid var(--gold);margin-bottom:1rem}
+dt{font-weight:700}
+.hero{width:100%;height:40vh;object-fit:cover;background:var(--blue);margin-bottom:1.5rem}
+footer{background:var(--navy);color:var(--white);text-align:center;padding:2.5rem 5vw;overflow-wrap:anywhere}
+footer h2{color:var(--white)}footer a{color:var(--gold)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Servicios a la par */
+.cards{grid-template-columns:1fr 1fr;gap:clamp(.5rem,2vw,1.25rem);max-width:940px;margin:0 auto;padding:clamp(.5rem,2vw,1.25rem);background:none}
+.card{height:auto;min-height:0;aspect-ratio:4/5;border-radius:6px}
+@media(max-width:500px){.card{aspect-ratio:3/4}}
+.card img{position:absolute;inset:0}
+.card span{align-items:flex-end;padding:.75rem;background:linear-gradient(transparent 25%,#123b65f2 80%);font-size:clamp(.8rem,2vw,1.15rem);overflow-wrap:anywhere;hyphens:auto}
+.card:hover span{background:linear-gradient(transparent 25%,#1e5aa8f2 80%)}
+/* Eslogan destacado */
+.slogan{background:var(--gold);color:var(--navy);border:0;font-size:clamp(1rem,2vw,1.25rem);font-weight:700;padding:1rem 5vw}
+/* Sobre nosotros */
+#sobre-nosotros{background:linear-gradient(160deg,#1e5aa8,#174a86)}
+#sobre-nosotros>h2,#sobre-nosotros>h3{color:var(--white);text-align:center}
+#sobre-nosotros>h2::after{content:"";display:block;width:70px;height:4px;background:var(--gold);margin:.5rem auto 0}
+.mv article,dl div{border-radius:6px;border-top-width:6px}
+/* Carrusel: cada logo en su tarjeta */
+.carousel img{background:var(--bg);border:1px solid #d5dce6;border-radius:6px;padding:.5rem}
+.menu a,.menu button{font-size:.95rem;font-weight:600;line-height:1.4}
